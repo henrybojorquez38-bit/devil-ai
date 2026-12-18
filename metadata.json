@@ -1,0 +1,8 @@
+{
+  "name": "Remix Devil AI ",
+  "description": "Upload evocative imagery to analyze atmosphere, ghostwrite literary opening stories, narrate with expressive AI voices, and co-write with Demonio AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

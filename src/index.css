@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-display {
+    font-family: 'Cinzel', Georgia, serif;
+  }
+  .font-serif-story {
+    font-family: 'EB Garamond', Garamond, Georgia, serif;
+  }
+  .font-sans-ui {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom velvet & neon scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050308;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #331a0a;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 107, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff6b00;
+}
+
+/* Fallen Angel Neon Fire Glow Keyframes */
+@keyframes neonFirePulse {
+  0%, 100% {
+    opacity: 0.8;
+    filter: drop-shadow(0 0 15px rgba(255, 107, 0, 0.6));
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 30px rgba(255, 107, 0, 0.9));
+  }
+}
+
+.animate-neon-fire {
+  animation: neonFirePulse 3s ease-in-out infinite;
+}
